@@ -160,7 +160,7 @@ def compute_event_triggered_stm(features, tau_rec, tau_fac, U, dt=1.0):
     return results
 
 
-# ================= 4. 绘图 (新增 R·f 三柱并排) =================
+
 def plot_subfig_d():
     tau_rec, tau_fac, U = load_shd_stm_parameters("best_model_shd.pth")
     features = load_shd_test_features(
@@ -180,7 +180,7 @@ def plot_subfig_d():
     rf_means = [stats[g][4] for g in groups]
     rf_stds = [stats[g][5] for g in groups]
 
-    # 1. R (Resource) - 蓝
+    # 1. R (Resource) 
     ax.bar(
         x - width,
         R_means,
@@ -225,7 +225,7 @@ def plot_subfig_d():
         error_kw={"elinewidth": 0.5},
     )
 
-    # 留出右上角图例空间
+    
     ax.set_ylim(0, 1.12)
     ax.set_ylabel("Synaptic State", labelpad=2)
 
