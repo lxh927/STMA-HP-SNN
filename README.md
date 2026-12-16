@@ -28,7 +28,7 @@ STMA-HP-SNN/
 └── README.md
 
 🛠️ Installation
-git clone https://github.com/YOUR_USERNAME/STMA-HP-SNN.git
+git clone https://github.com/lxh927/STMA-HP-SNN.git
 cd STMA-HP-SNN
 pip install -r requirements.txt
 
